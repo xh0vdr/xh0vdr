@@ -9,7 +9,7 @@
 
 </div>
 
-## / About
+## About
 
 I'm **Ahmad Babar**, a Computer Science student at FAST-NUCES, Lahore.
 
@@ -21,7 +21,7 @@ problems and turning unconventional ideas into useful products.
 
 ---
 
-## / Currently building
+##  Currently building
 
 ### LockedIn
 A digital accountability platform built around commitment,
@@ -37,7 +37,7 @@ model generated a piece of text.
 
 ---
 
-## / Technical toolkit
+##  Technical toolkit
 
 <div align="center">
 
@@ -54,7 +54,7 @@ model generated a piece of text.
 
 ---
 
-## / Development activity
+##  Development activity
 
 <div align="center">
 
