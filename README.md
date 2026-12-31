@@ -1,64 +1,74 @@
 
+<table>
+<tr>
+<td width="48%">
+
+<img src="./assets/hands.gif" width="100%" alt="Experimental hands collage"/>
+
+</td>
+<td width="52%">
+
+<sub> xhv0dr </sub>
+
+<h1>ahmad babar.</h1>
+
+computer science @ fast-nuces
+
+<i>an ongoing experiment.</i>
+
+<br/>
+
+software / machine intelligence / design
+
+<br/>
+
+<a href="https://github.com/xhv0dr?tab=repositories">explore my work ↗</a>
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+## selected work.
+
+<img src="./assets/selected-work.png" width="100%" alt="Selected projects — experimental editorial artwork"/>
+
+<table>
+<tr>
+<td width="50%">
+
+**LockedIn**
+
+An experiment in digital accountability.
+
+<sub>Product development · Full-stack · AWS</sub>
+
+</td>
+<td width="50%">
+
+**LLM Attribution**
+
+Finding identity in machine-generated language.
+
+<sub>Machine learning · NLP · Research</sub>
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+## fragments.
+
+```
+currently exploring  /  artificial intelligence
+currently building   /  digital experiences
+currently learning   /  everything else
+```
+
+<br/>
+
 <div align="center">
-
-<img src="./assets/banner.svg" width="100%" alt="Ahmad Babar — Digital Lab"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1200&color=B98A60&center=true&vCenter=true&width=500&lines=Building+digital+experiences.;Exploring+artificial+intelligence.;Turning+ideas+into+reality.;Always+in+development." alt="Animated introduction"/>
-
-![Profile views](https://komarev.com/ghpvc/?username=xhv0dr&color=8B5E3C&style=flat-square&label=VISITORS)
-
-</div>
-
-## About
-
-I'm **Ahmad Babar**, a Computer Science student at FAST-NUCES, Lahore.
-
-Interested in the intersection of artificial intelligence,
-software engineering and creative product development.
-
-I enjoy experimenting with technology, solving difficult
-problems and turning unconventional ideas into useful products.
-
----
-
-##  Currently building
-
-### LockedIn
-A digital accountability platform built around commitment,
-private progress and meaningful proof of work.
-
-`Full-stack` `AWS` `Product Development`
-
-### LLM Authorship Attribution
-Exploring how machine learning can identify which language
-model generated a piece of text.
-
-`NLP` `Machine Learning` `Python`
-
----
-
-##  Technical toolkit
-
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-211610?style=for-the-badge&logo=python&logoColor=C8996B)
-![C++](https://img.shields.io/badge/C++-211610?style=for-the-badge&logo=cplusplus&logoColor=C8996B)
-![JavaScript](https://img.shields.io/badge/JavaScript-211610?style=for-the-badge&logo=javascript&logoColor=C8996B)
-![TypeScript](https://img.shields.io/badge/TypeScript-211610?style=for-the-badge&logo=typescript&logoColor=C8996B)
-![React](https://img.shields.io/badge/React-211610?style=for-the-badge&logo=react&logoColor=C8996B)
-![AWS](https://img.shields.io/badge/AWS-211610?style=for-the-badge&logo=amazonwebservices&logoColor=C8996B)
-![Git](https://img.shields.io/badge/Git-211610?style=for-the-badge&logo=git&logoColor=C8996B)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-211610?style=for-the-badge&logo=postgresql&logoColor=C8996B)
-
-</div>
-
-
----
-
-<div align="center">
-
-**Explore. Experiment. Execute.**
-
-<sub>AHMAD BABAR © XHV0DR</sub>
-
+<sub>work in progress, indefinitely.</sub>
 </div>
