@@ -37,7 +37,7 @@ model generated a piece of text.
 
 ---
 
-## /Technical toolkit
+## Technical toolkit
 
 <div align="center">
 
