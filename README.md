@@ -58,11 +58,9 @@ model generated a piece of text.
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=xhv0dr&show_icons=true&hide_border=true&bg_color=14100D&title_color=C8996B&text_color=E4D2C0&icon_color=B98A60" alt="GitHub statistics"/>
+<img src="https://streak-stats.demolab.com?user=xhv0dr&background=14100D&border=38261D&ring=C8996B&fire=C8996B&currStreakNum=F1E4D4&sideNums=F1E4D4&currStreakLabel=C8996B&sideLabels=C8996B&dates=A38A74&hide_border=true" />
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=xhv0dr&layout=compact&hide_border=true&bg_color=14100D&title_color=C8996B&text_color=E4D2C0" alt="Top languages"/>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=xhv0dr&bg_color=14100D&color=C8996B&line=B98A60&point=F1E4D4&area=true&area_color=68452E&hide_border=true" alt="Contribution activity"/>
+[Explore my repositories](https://github.com/xhv0dr?tab=repositories)
 
 </div>
 
