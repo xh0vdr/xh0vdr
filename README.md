@@ -1,73 +1,77 @@
 
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340">
-  <defs>
-    <linearGradient id="bg" x2="1" y2="1">
-      <stop stop-color="#0D0B09"/>
-      <stop offset="1" stop-color="#352116"/>
-    </linearGradient>
-    <radialGradient id="glow">
-      <stop stop-color="#B98350" stop-opacity=".23"/>
-      <stop offset="1" stop-color="#B98350" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0V32" fill="none" stroke="#8F6545" stroke-opacity=".10"/>
-    </pattern>
-  </defs>
+<div align="center">
 
-  <rect width="1200" height="340" rx="16" fill="url(#bg)"/>
-  <rect width="1200" height="340" rx="16" fill="url(#grid)"/>
-  <circle cx="960" cy="170" r="255" fill="url(#glow)"/>
+<img src="./assets/banner.svg" width="100%" alt="Ahmad Babar — Digital Lab"/>
 
-  <rect x="44" y="44" width="36" height="3" fill="#C8996B">
-    <animate attributeName="width" values="36;120;36" dur="5s" repeatCount="indefinite"/>
-  </rect>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1200&color=B98A60&center=true&vCenter=true&width=500&lines=Building+digital+experiences.;Exploring+artificial+intelligence.;Turning+ideas+into+reality.;Always+in+development." alt="Animated introduction"/>
 
-  <text x="44" y="82" fill="#C8996B" font-family="monospace" font-size="16" letter-spacing="5">
-    XHV0DR / DIGITAL LAB
-  </text>
+![Profile views](https://komarev.com/ghpvc/?username=xhv0dr&color=8B5E3C&style=flat-square&label=VISITORS)
 
-  <text x="40" y="164" fill="#F1E4D4" font-family="Arial, sans-serif" font-size="76" font-weight="bold" letter-spacing="-3">
-    AHMAD BABAR.
-  </text>
+</div>
 
-  <text x="44" y="211" fill="#C8996B" font-family="monospace" font-size="19">
-    Software. Intelligence. Creativity.
-  </text>
+## / About
 
-  <text x="44" y="274" fill="#9C8271" font-family="monospace" font-size="15">
-    Currently building the next thing.
-  </text>
+I'm **Ahmad Babar**, a Computer Science student at FAST-NUCES, Lahore.
 
-  <rect x="356" y="260" width="10" height="18" fill="#C8996B">
-    <animate attributeName="opacity" values="1;0;1" dur="1.2s" repeatCount="indefinite"/>
-  </rect>
+Interested in the intersection of artificial intelligence,
+software engineering and creative product development.
 
-  <g transform="translate(960 170)" fill="none" stroke="#C8996B">
-    <circle r="125" stroke-opacity=".25"/>
-    <circle r="100" stroke-opacity=".35"/>
-    <circle r="72" stroke-opacity=".55"/>
-    <circle r="40" stroke-opacity=".2"/>
+I enjoy experimenting with technology, solving difficult
+problems and turning unconventional ideas into useful products.
 
-    <g>
-      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="16s" repeatCount="indefinite"/>
-      <circle r="145" stroke-dasharray="85 826" stroke-width="2"/>
-      <circle cy="-145" r="5" fill="#E9BE92"/>
-    </g>
+---
 
-    <g>
-      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="9s" repeatCount="indefinite"/>
-      <ellipse rx="130" ry="55" stroke-opacity=".65"/>
-      <circle cx="130" r="4" fill="#C8996B"/>
-    </g>
+## / Currently building
 
-    <circle r="15" fill="#C8996B" stroke="none">
-      <animate attributeName="opacity" values=".3;1;.3" dur="3s" repeatCount="indefinite"/>
-      <animate attributeName="r" values="12;20;12" dur="3s" repeatCount="indefinite"/>
-    </circle>
-  </g>
+### LockedIn
+A digital accountability platform built around commitment,
+private progress and meaningful proof of work.
 
-  <path d="M44 313H1156" stroke="#78553B" stroke-opacity=".55"/>
-  <rect x="44" y="311" width="80" height="3" fill="#C8996B">
-    <animate attributeName="x" values="44;1076;44" dur="10s" repeatCount="indefinite"/>
-  </rect>
-</svg>
+`Full-stack` `AWS` `Product Development`
+
+### LLM Authorship Attribution
+Exploring how machine learning can identify which language
+model generated a piece of text.
+
+`NLP` `Machine Learning` `Python`
+
+---
+
+## / Technical toolkit
+
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-211610?style=for-the-badge&logo=python&logoColor=C8996B)
+![C++](https://img.shields.io/badge/C++-211610?style=for-the-badge&logo=cplusplus&logoColor=C8996B)
+![JavaScript](https://img.shields.io/badge/JavaScript-211610?style=for-the-badge&logo=javascript&logoColor=C8996B)
+![TypeScript](https://img.shields.io/badge/TypeScript-211610?style=for-the-badge&logo=typescript&logoColor=C8996B)
+![React](https://img.shields.io/badge/React-211610?style=for-the-badge&logo=react&logoColor=C8996B)
+![AWS](https://img.shields.io/badge/AWS-211610?style=for-the-badge&logo=amazonwebservices&logoColor=C8996B)
+![Git](https://img.shields.io/badge/Git-211610?style=for-the-badge&logo=git&logoColor=C8996B)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-211610?style=for-the-badge&logo=postgresql&logoColor=C8996B)
+
+</div>
+
+---
+
+## / Development activity
+
+<div align="center">
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=xhv0dr&show_icons=true&hide_border=true&bg_color=14100D&title_color=C8996B&text_color=E4D2C0&icon_color=B98A60" alt="GitHub statistics"/>
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=xhv0dr&layout=compact&hide_border=true&bg_color=14100D&title_color=C8996B&text_color=E4D2C0" alt="Top languages"/>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=xhv0dr&bg_color=14100D&color=C8996B&line=B98A60&point=F1E4D4&area=true&area_color=68452E&hide_border=true" alt="Contribution activity"/>
+
+</div>
+
+---
+
+<div align="center">
+
+**Explore. Experiment. Execute.**
+
+<sub>AHMAD BABAR © XHV0DR</sub>
+
+</div>
