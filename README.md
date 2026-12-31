@@ -1,66 +1,77 @@
 
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="Ahmad Babar — Digital Lab"/>
+```
+ ██╗  ██╗██╗  ██╗██╗   ██╗ ██████╗ ██████╗ ██████╗ 
+ ╚██╗██╔╝██║  ██║██║   ██║██╔═████╗██╔══██╗██╔══██╗
+  ╚███╔╝ ███████║██║   ██║██║██╔██║██║  ██║██████╔╝
+  ██╔██╗ ██╔══██║╚██╗ ██╔╝████╔╝██║██║  ██║██╔══██╗
+ ██╔╝ ██╗██║  ██║ ╚████╔╝ ╚██████╔╝██████╔╝██║  ██║
+ ╚═╝  ╚═╝╚═╝  ╚═╝  ╚═══╝   ╚═════╝ ╚═════╝ ╚═╝  ╚═╝
+```
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1200&color=B98A60&center=true&vCenter=true&width=500&lines=Building+digital+experiences.;Exploring+artificial+intelligence.;Turning+ideas+into+reality.;Always+in+development." alt="Animated introduction"/>
-
-![Profile views](https://komarev.com/ghpvc/?username=xh0vdr&color=8B5E3C&style=flat-square&label=VISITORS)
-
-</div>
-
-##  About
-
-I'm **Ahmad Babar**, a Computer Science student at FAST-NUCES, Lahore.
-
-Interested in the intersection of artificial intelligence,
-software engineering and creative product development.
-
-I enjoy experimenting with technology, solving difficult
-problems and turning unconventional ideas into useful products.
-
----
-
-##  Currently building
-
-### LockedIn
-A digital accountability platform built around commitment,
-private progress and meaningful proof of work.
-
-`Full-stack` `AWS` `Product Development`
-
-### LLM Authorship Attribution
-Exploring how machine learning can identify which language
-model generated a piece of text.
-
-`NLP` `Machine Learning` `Python`
-
----
-
-##  Technical toolkit
-
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-211610?style=for-the-badge&logo=python&logoColor=C8996B)
-![C++](https://img.shields.io/badge/C++-211610?style=for-the-badge&logo=cplusplus&logoColor=C8996B)
-![JavaScript](https://img.shields.io/badge/JavaScript-211610?style=for-the-badge&logo=javascript&logoColor=C8996B)
-![TypeScript](https://img.shields.io/badge/TypeScript-211610?style=for-the-badge&logo=typescript&logoColor=C8996B)
-![React](https://img.shields.io/badge/React-211610?style=for-the-badge&logo=react&logoColor=C8996B)
-![AWS](https://img.shields.io/badge/AWS-211610?style=for-the-badge&logo=amazonwebservices&logoColor=C8996B)
-![Git](https://img.shields.io/badge/Git-211610?style=for-the-badge&logo=git&logoColor=C8996B)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-211610?style=for-the-badge&logo=postgresql&logoColor=C8996B)
+`AHMAD BABAR // PK`
 
 </div>
 
----
+```text
+┌──────────────────────────────────────────────┐
+│  ahmad@xhv0dr:~$ whoami                     │
+├──────────────────────────────────────────────┤
+│                                              │
+│  Name       : Ahmad Babar                    │
+│  Education  : BS Computer Science            │
+│  University : FAST-NUCES                      │
+│  Interests  : AI, Software, Design           │
+│  Status     : In development                 │
+│                                              │
+└──────────────────────────────────────────────┘
+```
 
+### ~/projects
 
----
+```text
+.
+├── lockedin/
+│   └── Digital accountability platform
+│
+├── llm-attribution/
+│   └── Machine-generated text classification
+│
+└── experiments/
+    └── Ideas, prototypes & unfinished things
+```
+
+### ~/stack
+
+```
+[ Python ] [ C++ ] [ JavaScript ]
+[ React  ] [ AWS ] [ PostgreSQL ]
+```
+
+### ~/currently
+
+```text
+  > Building
+  > Learning
+  > Experimenting
+  > Repeat_
+```
 
 <div align="center">
 
-**Explore. Experiment. Execute.**
+```
+         _________________
+        |  _____________  |
+        | |             | |
+        | |    >_       | |
+        | |_____________| |
+        |_________________|
+           _[_______]_
+       ___[___________]___
+      |___________________|
+```
 
-<sub>AHMAD BABAR © xh0vde</sub>
+`EOF — work in progress.`
 
 </div>
