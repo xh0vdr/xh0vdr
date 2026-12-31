@@ -5,11 +5,11 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1200&color=B98A60&center=true&vCenter=true&width=500&lines=Building+digital+experiences.;Exploring+artificial+intelligence.;Turning+ideas+into+reality.;Always+in+development." alt="Animated introduction"/>
 
-![Profile views](https://komarev.com/ghpvc/?username=xhv0dr&color=8B5E3C&style=flat-square&label=VISITORS)
+![Profile views](https://komarev.com/ghpvc/?username=xh0vdr&color=8B5E3C&style=flat-square&label=VISITORS)
 
 </div>
 
-## / About
+##  About
 
 I'm **Ahmad Babar**, a Computer Science student at FAST-NUCES, Lahore.
 
@@ -21,7 +21,7 @@ problems and turning unconventional ideas into useful products.
 
 ---
 
-## / Currently building
+##  Currently building
 
 ### LockedIn
 A digital accountability platform built around commitment,
@@ -37,7 +37,7 @@ model generated a piece of text.
 
 ---
 
-## / Technical toolkit
+##  Technical toolkit
 
 <div align="center">
 
@@ -54,15 +54,15 @@ model generated a piece of text.
 
 ---
 
-## / Development activity
+##  Development activity
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=xhv0dr&show_icons=true&hide_border=true&bg_color=14100D&title_color=C8996B&text_color=E4D2C0&icon_color=B98A60" alt="GitHub statistics"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=xh0vdr&show_icons=true&hide_border=true&bg_color=14100D&title_color=C8996B&text_color=E4D2C0&icon_color=B98A60" alt="GitHub statistics"/>
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=xhv0dr&layout=compact&hide_border=true&bg_color=14100D&title_color=C8996B&text_color=E4D2C0" alt="Top languages"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=xh0vdr&layout=compact&hide_border=true&bg_color=14100D&title_color=C8996B&text_color=E4D2C0" alt="Top languages"/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=xhv0dr&bg_color=14100D&color=C8996B&line=B98A60&point=F1E4D4&area=true&area_color=68452E&hide_border=true" alt="Contribution activity"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=xh0vdr&bg_color=14100D&color=C8996B&line=B98A60&point=F1E4D4&area=true&area_color=68452E&hide_border=true" alt="Contribution activity"/>
 
 </div>
 
@@ -72,6 +72,6 @@ model generated a piece of text.
 
 **Explore. Experiment. Execute.**
 
-<sub>AHMAD BABAR © XHV0DR</sub>
+<sub>AHMAD BABAR © xh0vde</sub>
 
 </div>
