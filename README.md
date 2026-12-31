@@ -58,7 +58,7 @@ model generated a piece of text.
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=xhv0dr &background=14100D&border=38261D&ring=C8996B&fire=C8996B&currStreakNum=F1E4D4&sideNums=F1E4D4&currStreakLabel=C8996B&sideLabels=C8996B&dates=A38A74&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=xhv0dr&background=14100D&border=38261D&ring=C8996B&fire=C8996B&currStreakNum=F1E4D4&sideNums=F1E4D4&currStreakLabel=C8996B&sideLabels=C8996B&dates=A38A74&hide_border=true" />
 
 [Explore my repositories](https://github.com/xhv0dr?tab=repositories)
 
